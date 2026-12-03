@@ -1,0 +1,9 @@
+{
+  "name": "Neeraj Gautam — Chief Architect & Enterprise Strategist",
+  "short_name": "Neeraj Gautam",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#e7f3ff",
+  "theme_color": "#0b3d91",
+  "icons": [{ "src": "assets/img/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }, { "src": "assets/img/icon-512.png", "sizes": "512x512", "type": "image/png" }]
+}

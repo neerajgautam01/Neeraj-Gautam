@@ -1,0 +1,126 @@
+<!-- {"title": "EA Ship & Tech Burger — Neeraj Gautam", "description": "Neeraj Gautam’s two models: Enterprise Architecture as a ship (strategy, governance, domain decks, agile iterations) and technology as a 13-layer burger, from infrastructure to containers.", "nav": "perspectives"} -->
+  <main id="main">
+    <section class="section first page-hero" data-scene="ship">
+      <div class="container">
+        <header class="section-head">
+          <nav class="crumbs reveal" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span aria-current="page">EA Ship & Tech Burger</span></nav>
+          <p class="section-index reveal">Perspectives</p>
+          <h1 class="page-title reveal" data-delay="1">Two models I <em>think</em> with</h1>
+          <p class="reveal" data-delay="2">Over eighteen years I have explained architecture to boards, engineers and students with two pictures: the enterprise as a ship and technology as a burger. Both are drawn here so you can explore them.</p>
+          <div class="hero-actions reveal" data-delay="3"><a class="btn btn-primary" href="#ship">Enterprise Architecture is a ship ↓</a><a class="btn btn-ghost" href="#burger">Technology is a burger ↓</a></div>
+        </header>
+      </div>
+    </section>
+    <!-- EA SHIP -->
+    <section id="ship" class="section ship-section" data-scene="ship">
+      <div class="container">
+        <header class="section-head center">
+          <p class="section-index reveal center">My model of EA</p>
+          <h2 class="reveal" data-delay="1">Enterprise Architecture is a <em>ship</em></h2>
+          <p class="reveal" data-delay="2">Strategy sets the heading, governance holds the helm, and every deck carries part of the enterprise. It sails on agile iterations, one wave at a time. Hover or tap any deck.</p>
+        </header>
+
+        <div class="ship-wrap reveal" role="region" aria-label="EA ship diagram, scrolls sideways on small screens" tabindex="0">
+          <svg class="ship" viewBox="0 0 1200 600" role="img" aria-labelledby="ship-title">
+            <title id="ship-title">Enterprise Architecture drawn as a ship, with each deck labelled</title>
+            <defs>
+              <linearGradient id="deckG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f80ff"/><stop offset="1" stop-color="#0b55d1"/></linearGradient>
+              <linearGradient id="hullG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14305e"/><stop offset="1" stop-color="#0a1c3d"/></linearGradient>
+              <linearGradient id="seaG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7cc4f5"/><stop offset="1" stop-color="#2d8fd5"/></linearGradient>
+            </defs>
+
+            <!-- business strategy heading -->
+            <g class="ship-arrow" data-deck="Business Strategy" data-info="The direction of travel. Architecture always follows business strategy: every deck below exists to move the enterprise toward it.">
+              <path d="M745 60 H950 V38 L1010 82 L950 126 V104 H745 Z" fill="#ff8a1f"/>
+              <text x="858" y="89" class="ship-t ship-t-lg">Business Strategy</text>
+            </g>
+
+            <g class="ship-body">
+              <!-- superstructure silhouettes -->
+              <g fill="url(#hullG)">
+                <rect x="108" y="150" width="290" height="40" rx="4"/>
+                <rect x="175" y="122" width="14" height="30"/><rect x="315" y="122" width="14" height="30"/>
+                <rect x="232" y="120" width="60" height="32" rx="6"/><circle cx="250" cy="112" r="9"/>
+                <circle cx="456" cy="198" r="26"/><rect x="440" y="210" width="32" height="30"/>
+                <path d="M650 120 L668 116 L728 222 L700 226 Z"/>
+                <rect x="620" y="128" width="86" height="8"/><rect x="680" y="160" width="60" height="7"/><rect x="700" y="188" width="56" height="7"/>
+                <rect x="612" y="215" width="200" height="30"/>
+                <rect x="910" y="210" width="6" height="60"/><rect x="1128" y="292" width="5" height="68"/>
+                <path d="M40 316 H930 L1060 330 L1185 352 L1120 470 L80 470 Q40 420 40 316 Z"/>
+              </g>
+
+              <!-- decks -->
+              <g class="decks">
+                <g data-deck="EA Strategy" data-info="The captain’s intent: why the enterprise invests in architecture, which outcomes it serves and how success is measured."><rect x="195" y="182" width="154" height="46" rx="8"/><text x="272" y="211" class="ship-t">EA Strategy</text></g>
+                <g data-deck="EA Operating Model" data-info="How architecture is run day to day: the EA Centre of Excellence, the Architecture Review Board, engagement model, roles and cadence."><rect x="138" y="236" width="212" height="62" rx="8"/><text x="244" y="273" class="ship-t">EA Operating Model</text></g>
+                <g data-deck="Enterprise Principles, Methods, etc." data-info="Guiding principles, standards and methods (TOGAF, ArchiMate, IT4IT) that keep thousands of decisions consistent."><rect x="100" y="306" width="262" height="44" rx="8"/><text x="231" y="333" class="ship-t">Principles, Methods, etc.</text></g>
+                <g data-deck="Foundational enterprise decisions" data-info="The few choices that shape everything else, across business, data and applications, technology, integration and security."><rect x="80" y="358" width="350" height="62" rx="8"/><text x="255" y="384" class="ship-t">Foundational enterprise decisions</text><text x="255" y="406" class="ship-t ship-t-sm">Business · Data/Apps · Technology · Integration · Security</text></g>
+                <g data-deck="Enterprise Reference Architecture" data-info="Reusable reference models and patterns that every programme builds on, which is how I cut development time by 25%."><rect x="362" y="252" width="294" height="46" rx="8"/><text x="509" y="281" class="ship-t">Enterprise Reference Architecture</text></g>
+                <g data-deck="Goals, Value Chain, Capability, Business Processes" data-info="Business architecture: capability maps, value streams and processes that connect strategy to change."><rect x="368" y="306" width="304" height="44" rx="8"/><text x="520" y="333" class="ship-t">Goals · Value Chain · Capability</text></g>
+                <g data-deck="Enterprise Governance" data-info="Standards management, architecture reviews and decision records: the ARB at the helm, so the ship holds its course."><rect x="436" y="358" width="244" height="62" rx="8"/><text x="558" y="384" class="ship-t">Enterprise Governance</text><text x="558" y="406" class="ship-t ship-t-sm">e.g. Standards Management</text></g>
+                <g data-deck="Domain Architecture" data-info="Navigation per domain: business, data, application and technology roadmaps that chart each part of the voyage."><rect x="622" y="210" width="140" height="40" rx="8"/><text x="692" y="236" class="ship-t">Domain Arch</text></g>
+                <g data-deck="Data &amp; App Architecture" data-info="The application portfolio and data landscape, rationalised and governed in LeanIX, HOPEX and Avolution."><rect x="668" y="256" width="260" height="42" rx="8"/><text x="798" y="283" class="ship-t">Data &amp; App Architecture</text></g>
+                <g data-deck="Security Architecture" data-info="Security by design: identity and access, PKI, zero trust and compliance with GDPR, CCPA and DPDP."><rect x="678" y="306" width="256" height="44" rx="8"/><text x="806" y="333" class="ship-t">Security Architecture</text></g>
+                <g data-deck="Infrastructure" data-info="The engine room: cloud, hybrid and data-centre platforms, landing zones, HA/DR and Kubernetes."><rect x="686" y="358" width="262" height="62" rx="8"/><text x="817" y="384" class="ship-t">Infrastructure</text><text x="817" y="406" class="ship-t ship-t-sm">Cloud · Hybrid · Data centre</text></g>
+                <g data-deck="Implementation" data-info="The bow that cuts the water: delivery programmes that turn architecture into running systems."><rect x="956" y="370" width="176" height="44" rx="8"/><text x="1044" y="397" class="ship-t">Implementation</text></g>
+                <g data-deck="Operations, Monitoring &amp; Continuous Improvement" data-info="The hull that keeps everything afloat: run, observe and improve, so the enterprise stays seaworthy after go-live."><rect x="80" y="428" width="1040" height="30" rx="8"/><text x="600" y="448" class="ship-t ship-t-sm">Operations, Monitoring &amp; Continuous Improvement</text></g>
+              </g>
+            </g>
+
+            <!-- sea -->
+            <g class="sea">
+              <path class="wave w1" d="M-200 478 Q-150 462 -100 478 T0 478 T100 478 T200 478 T300 478 T400 478 T500 478 T600 478 T700 478 T800 478 T900 478 T1000 478 T1100 478 T1200 478 T1300 478 T1400 478 V600 H-200 Z" fill="url(#seaG)" opacity=".55"/>
+              <path class="wave w2" d="M-200 490 Q-140 474 -80 490 T40 490 T160 490 T280 490 T400 490 T520 490 T640 490 T760 490 T880 490 T1000 490 T1120 490 T1240 490 T1360 490 V600 H-200 Z" fill="url(#seaG)" opacity=".8"/>
+            </g>
+
+            <!-- agile iterations -->
+            <g class="iterations" data-deck="Agile Iterations" data-info="The water the ship sails through: iterative delivery, sprint after sprint, each wave moving the enterprise forward.">
+              <g class="iter-track">
+                <g transform="translate(40 518)"><path d="M0 0 H150 L178 30 L150 60 H0 L28 30 Z"/><text x="89" y="37" class="ship-t">Agile Iteration</text></g>
+                <g transform="translate(225 518)"><path d="M0 0 H150 L178 30 L150 60 H0 L28 30 Z"/><text x="89" y="37" class="ship-t">Agile Iteration</text></g>
+                <g transform="translate(410 518)"><path d="M0 0 H150 L178 30 L150 60 H0 L28 30 Z"/><text x="89" y="37" class="ship-t">Agile Iteration</text></g>
+                <g transform="translate(595 518)"><path d="M0 0 H150 L178 30 L150 60 H0 L28 30 Z"/><text x="89" y="37" class="ship-t">Agile Iteration</text></g>
+                <g transform="translate(780 518)"><path d="M0 0 H150 L178 30 L150 60 H0 L28 30 Z"/><text x="89" y="37" class="ship-t">Agile Iteration</text></g>
+                <g transform="translate(965 518)"><path d="M0 0 H150 L178 30 L150 60 H0 L28 30 Z"/><text x="89" y="37" class="ship-t">Agile Iteration</text></g>
+              </g>
+            </g>
+          </svg>
+          <div class="ship-info" aria-live="polite">
+            <h3>Business Strategy</h3>
+            <p>The direction of travel. Architecture always follows business strategy: every deck below exists to move the enterprise toward it.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- TECH BURGER -->
+    <section id="burger" class="section burger-section" data-scene="burger">
+      <div class="container">
+        <header class="section-head center">
+          <p class="section-index reveal center">My model of technology</p>
+          <h2 class="reveal" data-delay="1">Technology is a <em>burger</em></h2>
+          <p class="reveal" data-delay="2">Every layer matters, and the order matters even more. Infrastructure is the bottom bun and containers are the top. Scroll and the stack I have built with over 18 years comes apart, layer by layer.</p>
+        </header>
+        <div class="burger-stage">
+          <canvas aria-hidden="true"></canvas>
+          <ol class="burger-labels">
+            <li class="burger-label side-l" tabindex="0"><strong>Containerization</strong><span>Docker · Kubernetes · Red Hat OpenShift</span></li>
+            <li class="burger-label side-r" tabindex="0"><strong>Architecture Styles</strong><span>Monolithic · Microservices · Layered · SOA · Space-based · Shared-nothing · Event-driven · Serverless · Clean</span></li>
+            <li class="burger-label side-l" tabindex="0"><strong>CI Tools</strong><span>Jenkins · Hudson · JFrog · GitLab · Chef · Terraform · SVN · GitHub · Bitbucket · Sonar · FindBugs · Checkstyle · PMD</span></li>
+            <li class="burger-label side-r" tabindex="0"><strong>Monitoring &amp; Logging</strong><span>AppDynamics · Nagios · Dynatrace · Spark · Logstash · Kibana</span></li>
+            <li class="burger-label side-l" tabindex="0"><strong>Web / Portal Frameworks</strong><span>Java · Spring Boot · AngularJS · ReactJS · Liferay · WebSphere · WebCenter · Alfresco · AEM</span></li>
+            <li class="burger-label side-r" tabindex="0"><strong>Integration · Workflow · Messaging</strong><span>Apache Camel · JBoss Fuse · Oracle SOA Suite · WSO2 · OpenText · jBPM · Drools · Kaleo · JMS · ActiveMQ · IBM MQ · Tibco</span></li>
+            <li class="burger-label side-l" tabindex="0"><strong>Engines</strong><span>Velocity · FreeMarker · Lucene · Solr · Elasticsearch · Jasper · BIRT</span></li>
+            <li class="burger-label side-r" tabindex="0"><strong>APIs</strong><span>REST · SOAP · GraphQL</span></li>
+            <li class="burger-label side-l" tabindex="0"><strong>BI / Big Data</strong><span>SAS · Power BI · Oracle BI</span></li>
+            <li class="burger-label side-r" tabindex="0"><strong>Caching &amp; Testing</strong><span>CDN · Redis · Memory cache · JUnit · Mockito · Protractor · Gauge · JMeter · Grafana · LoadRunner · Jira · HPQC</span></li>
+            <li class="burger-label side-l" tabindex="0"><strong>Programming Languages</strong><span>Java · Python · PHP · JavaScript / TypeScript</span></li>
+            <li class="burger-label side-r" tabindex="0"><strong>Database</strong><span>Oracle · MySQL · MSSQL · PostgreSQL · MongoDB · CouchDB · BigQuery · Cassandra</span></li>
+            <li class="burger-label side-l" tabindex="0"><strong>Infrastructure</strong><span>AWS · Azure · Oracle Cloud · Liferay Cloud · RHEL · AIX · Debian · CentOS · Windows</span></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+    <nav class="next-page container reveal" aria-label="Next page">
+      <a href="writing.html"><span>Next</span><strong>Writing →</strong></a>
+    </nav>
+  </main>

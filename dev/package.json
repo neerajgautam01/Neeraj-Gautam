@@ -1,0 +1,18 @@
+{
+  "name": "neeraj-gautam-3d-source",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Source for the 3D scene and page scripts. The built site lives one folder up and needs no build to deploy.",
+  "type": "module",
+  "scripts": {
+    "build": "node build-pages.mjs && node build.mjs",
+    "pages": "node build-pages.mjs",
+    "bundle": "node build.mjs",
+    "watch": "node build.mjs --watch",
+    "serve": "npx --yes serve .. -l 5173"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "three": "0.187.0"
+  }
+}
