@@ -5,9 +5,10 @@
 // Usage: cd dev && npm run pages
 import { readFileSync, writeFileSync, readdirSync, mkdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
+import { fileURLToPath } from 'node:url';
 
-const SITE = new URL('./site/', import.meta.url).pathname;
-const ROOT = new URL('../', import.meta.url).pathname;
+const SITE = fileURLToPath(new URL('./site/', import.meta.url));
+const ROOT = fileURLToPath(new URL('../', import.meta.url));
 const part = name => readFileSync(join(SITE, 'partials', name), 'utf8');
 const [ head, scene, header, footer ] = [ 'head.html', 'scene.html', 'header.html', 'footer.html' ].map(part);
 const NAV = [ 'about', 'clients', 'experience', 'perspectives', 'writing', 'dharma', 'contact' ];
